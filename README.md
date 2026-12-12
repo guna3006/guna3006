@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media.licdn.com/dms/image/v2/D5603AQHWBh3Zhw8GQA/profile-displayphoto-scale_400_400/B56aBWf2gqJ8Ag-/0/1788157586943?e=1789603200&v=beta&t=SlVWlNKtIz8VvUuQCCc4dSBYncycBkJ1zMDubD9k2q8" width="150" height="150" alt="Gunasegarran Magadevan" style="border-radius:50%" />
+<img src="https://avatars.githubusercontent.com/u/36212351?s=400&u=bbff8c7bcbab27817fbd4f0f1d1adcee27c5a428&v=4" width="150" height="150" alt="Gunasegarran Magadevan" style="border-radius:50%" />
 
 # Gunasegarran Magadevan
 
